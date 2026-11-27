@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Smash — Indoor Badminton &amp; Pickleball Arena | Tollygunge, Kolkata</title>
+  <link rel="icon" type="image/png" href="/assets/the-smash-logo-transparent.png" />
+  <meta
+    name="description"
+    content="The Smash at 61 Basanta Lal Saha Rd, Kalabagan, Tollygunge, Kolkata. Indoor acrylic badminton &amp; pickleball courts open daily 6 AM – 11:30 PM. Live Google venue sync."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Real-Time Google Share Link Telemetry Strip -->
+  <div class="live-telemetry-bar" role="region" aria-label="Live Venue Telemetry">
+    <div class="container telemetry-inner">
+      <div class="telemetry-left">
+        <span id="live-status-pill" class="status-pill is-loading">
+          <span class="status-dot"></span>
+          <span id="live-status-text">Checking Kolkata hours…</span>
+        </span>
+        <span class="telemetry-meta" id="live-countdown">Syncing live data</span>
+        <span class="telemetry-divider" aria-hidden="true">•</span>
+        <span class="telemetry-meta mono" id="ist-clock">--:-- IST</span>
+      </div>
+      <div class="telemetry-right">
+        <a
+          id="source-share-link"
+          href="https://share.google/sTMUJQR3x8wkCKUmE"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="source-chip"
+          title="Open original Google Share listing"
+        >
+          <span class="source-icon">G</span>
+          <span id="sync-mode-label">Synced from share.google</span>
+        </a>
+        <button id="sync-live-btn" type="button" class="sync-btn">
+          <svg class="sync-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+            <path d="M16 16h5v5" />
+          </svg>
+          <span>Sync Live Data</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="The Smash Home">
+        <img
+          class="brand-crest"
+          src="/assets/the-smash-logo-transparent.png"
+          alt="The Smash Official Crest Logo"
+        />
+        <div class="brand-text">
+          <span class="brand-title">THE SMASH</span>
+          <span class="brand-sub">Tollygunge · Kolkata</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#arena">Arena</a>
+        <a href="#sports">Sports &amp; Rates</a>
+        <a href="#crowd">Live Crowd</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location">Visit Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-call-btn" href="tel:+917439846078" class="btn btn-ghost">Call 074398 46078</a>
+        <a
+          id="nav-book-btn"
+          href="https://www.district.in/play/the-smash-the-smash-kolkata-slots-booking"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+        >
+          Book Slot
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <a href="#arena">Arena</a>
+      <a href="#sports">Sports &amp; Rates</a>
+      <a href="#crowd">Live Crowd</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#location">Visit Us</a>
+      <div class="mobile-drawer-actions">
+        <a href="tel:+917439846078" class="btn btn-ghost">Call 074398 46078</a>
+        <a href="https://www.district.in/play/the-smash-the-smash-kolkata-slots-booking" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Slot on District</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Brochure Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow-badge">Kalabagan, Tollygunge · Opp. South City Garden</span>
+            <span class="eyebrow-tag">365 Days All-Weather Indoor</span>
+          </div>
+
+          <h1>
+            Kolkata's Indoor Arena for
+            <span class="text-accent">Badminton &amp; Pickleball.</span>
+          </h1>
+
+          <p class="hero-lead" id="hero-description">
+            A premium indoor sports facility on Basanta Lal Saha Road featuring pro acrylic multi-sport courts, perimeter green turf, LED floodlights, and on-site racket rentals for players of every level.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              id="hero-book-btn"
+              href="https://www.district.in/play/the-smash-the-smash-kolkata-slots-booking"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Book Court on District
+              <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+            </a>
+            <a href="#location" class="btn btn-outline btn-lg">Group &amp; Bulk Inquiry</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-value">
+                <span id="hero-rating">4.4</span> <span class="star-gold">★</span>
+              </div>
+              <div class="metric-label"><span id="hero-review-count">105</span> Google Reviews</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">6 AM – 11:30 PM</div>
+              <div class="metric-label">Open Daily · Mon–Sun</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">Acrylic + Turf</div>
+              <div class="metric-label">Indoor Floodlit Courts</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="showcase-frame">
+            <img
+              id="hero-photo"
+              src="/api/photo/main-court"
+              alt="The Smash indoor blue and terracotta acrylic badminton and pickleball court"
+              referrerpolicy="no-referrer"
+            />
+            <div class="showcase-overlay">
+              <div class="overlay-top">
+                <span class="overlay-chip">Live Google Sync</span>
+                <span class="overlay-chip mono" id="hero-coords">22.4952° N, 88.3396° E</span>
+              </div>
+              <div class="live-crowd-widget">
+                <div class="crowd-widget-header">
+                  <span>Current Arena Activity</span>
+                  <span id="hero-crowd-pct" class="mono">--%</span>
+                </div>
+                <div class="crowd-meter-track">
+                  <div id="hero-crowd-fill" class="crowd-meter-fill" style="width: 0%"></div>
+                </div>
+                <div class="crowd-widget-footer">
+                  <span id="hero-crowd-label">Calculating IST occupancy…</span>
+                  <span id="hero-peak-hint" class="muted">Peak ~8–9 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facility & Brochure Highlights -->
+    <section id="arena" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">The Facility Brochure</span>
+          <h2>Built for Year-Round Play in South Kolkata</h2>
+          <p>
+            Every detail inside The Smash is set up so casual rallies, evening cardio groups, and regular players can walk in and play—rain or shine.
+          </p>
+        </div>
+
+        <div id="highlights-grid" class="highlights-grid">
+          <!-- Populated dynamically from /api/venue-live -->
+        </div>
+
+        <div class="topic-strip">
+          <span class="topic-strip-title">What players mention most on Google:</span>
+          <div id="topic-chips" class="topic-chips"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sports & Pricing Guide -->
+    <section id="sports" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Courts &amp; Tariff Guide</span>
+          <h2>Badminton, Pickleball &amp; Group Slots</h2>
+          <p>
+            Transparent rates based on player-reported tariffs and venue options. Check District by Zomato or call reception for real-time slot availability.
+          </p>
+        </div>
+
+        <div class="sports-split">
+          <article class="sport-feature-card">
+            <div class="sport-badge badminton">Badminton Courts</div>
+            <h3>Indoor Acrylic Badminton</h3>
+            <p>
+              High-grip acrylic court surface inside a covered steel-truss shed with bright side-mounted LED floodlights and ventilation—ideal for singles, doubles, and daily cardio sessions.
+            </p>
+            <ul class="spec-list">
+              <li>Covered all-weather indoor enclosure</li>
+              <li>Rackets available for players without gear</li>
+              <li>Calm morning hours (6 AM – 11 AM) &amp; lively evenings</li>
+            </ul>
+          </article>
+
+          <article class="sport-feature-card">
+            <div class="sport-badge pickleball">Pickleball Courts</div>
+            <h3>Dedicated Pickleball Setup</h3>
+            <p>
+              Recognized by Tollygunge players as one of the top pickleball spots opposite South City Garden, featuring tournament-style acrylic bounce and crisp white kitchen lines.
+            </p>
+            <ul class="spec-list">
+              <li>True-bounce sports acrylic surface</li>
+              <li>Paddles &amp; rackets provided on-site</li>
+              <li>Beginner-friendly staff &amp; social group play</li>
+            </ul>
+          </article>
+        </div>
+
+        <div id="pricing-grid" class="pricing-grid">
+          <!-- Populated from /api/venue-live -->
+        </div>
+
+        <p class="pricing-disclaimer">
+          Note: Hourly rates (₹600/hr member, ₹800/hr non-member) reflect verified player reports on Google Reviews; exact dynamic slot pricing is displayed live at checkout on
+          <a href="https://www.district.in/play/the-smash-the-smash-kolkata-slots-booking" target="_blank" rel="noopener noreferrer">District by Zomato</a>
+          or via <a href="tel:+917439846078">074398 46078</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Live Crowd & Weekly Schedule -->
+    <section id="crowd" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Real-Time Planner</span>
+          <h2>Popular Times &amp; Weekly Hours</h2>
+          <p>
+            Plan your visit around Kolkata peak hours. Select any day below to inspect hourly crowd trends—today's active IST hour is highlighted automatically.
+          </p>
+        </div>
+
+        <div class="planner-grid">
+          <div class="planner-card">
+            <div class="planner-top">
+              <div>
+                <h3 id="crowd-day-heading">Today's Busyness</h3>
+                <p id="crowd-peak-summary" class="muted">Loading peak pattern…</p>
+              </div>
+              <div id="day-tabs" class="day-tabs" role="tablist" aria-label="Select day of week"></div>
+            </div>
+
+            <div id="popular-bars" class="popular-bars" aria-label="Hourly crowd chart"></div>
+            <div class="chart-legend">
+              <span><i class="legend-dot current"></i> Current IST Hour</span>
+              <span><i class="legend-dot peak"></i> Peak Hours (75%+)</span>
+              <span><i class="legend-dot normal"></i> Standard Hours</span>
+            </div>
+          </div>
+
+          <div class="schedule-card">
+            <div class="schedule-head">
+              <h3>Weekly Opening Hours</h3>
+              <span class="badge-365">Open 365 Days</span>
+            </div>
+            <ul id="weekly-hours-list" class="weekly-hours-list"></ul>
+            <div class="platform-badges">
+              <span class="platform-title">Also Listed &amp; Rated On</span>
+              <div id="platform-ratings" class="platform-row"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Venue Photo Gallery -->
+    <section id="gallery" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Inside The Arena</span>
+          <h2>Court Gallery &amp; Visual Tour</h2>
+          <p>
+            Real venue snapshots sourced from The Smash's Google listing—showing the indoor shed, illuminated crest entrance, acrylic lines, and green perimeter turf.
+          </p>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid">
+          <!-- Populated from /api/venue-live -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Google Reviews & Rating Breakdown -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Verified Player Feedback</span>
+          <h2>Google Reviews &amp; Ratings</h2>
+          <p>
+            Synced with Google's <strong id="reviews-summary-inline">4.4★ (105 reviews)</strong> listing, including direct responses from The Smash management.
+          </p>
+        </div>
+
+        <div class="reviews-overview">
+          <div class="score-box">
+            <div class="big-score" id="reviews-big-score">4.4</div>
+            <div class="score-stars" aria-label="4.4 out of 5 stars">★★★★☆</div>
+            <div class="score-total"><span id="reviews-total-count">105</span> Google reviews</div>
+          </div>
+          <div id="rating-bars" class="rating-bars"></div>
+        </div>
+
+        <div class="review-filters" role="group" aria-label="Filter reviews">
+          <button type="button" class="filter-chip is-active" data-filter="all">All Highlights</button>
+          <button type="button" class="filter-chip" data-filter="pickleball">Pickleball</button>
+          <button type="button" class="filter-chip" data-filter="badminton">Badminton</button>
+          <button type="button" class="filter-chip" data-filter="owner">With Owner Reply</button>
+        </div>
+
+        <div id="reviews-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Location, Map & Booking Inquiry -->
+    <section id="location" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Visit or Book</span>
+          <h2>Find The Smash in Tollygunge</h2>
+          <p>
+            Right opposite South City Garden on Basanta Lal Saha Road, Kalabagan—minutes from Tollygunge &amp; Prince Anwar Shah Road.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="map-column">
+            <div class="map-frame-wrap">
+              <iframe
+                title="The Smash Google Map Location"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=22.4951935,88.3396015&z=16&output=embed"
+              ></iframe>
+            </div>
+
+            <div class="address-card">
+              <div class="address-row">
+                <div>
+                  <h4>Address</h4>
+                  <p id="full-address">61, Basanta Lal Saha Rd, Kalabagan, Tollygunge, Kolkata, West Bengal 700053</p>
+                  <p class="landmark-note">Landmark: Opposite South City Garden · Plus Code: <span class="mono">F8WQ+3R Kolkata</span></p>
+                </div>
+                <button id="copy-address-btn" type="button" class="btn btn-ghost btn-sm">Copy</button>
+              </div>
+
+              <div class="contact-links-row">
+                <a href="tel:+917439846078" class="contact-pill">📞 074398 46078</a>
+                <a href="mailto:thesmashblsaha@gmail.com" class="contact-pill">✉️ thesmashblsaha@gmail.com</a>
+                <a href="https://www.instagram.com/thesmash_blsaha/" target="_blank" rel="noopener noreferrer" class="contact-pill">📸 @thesmash_blsaha</a>
+                <a id="open-maps-link" href="https://www.google.com/maps/place/The+Smash/@22.4951935,88.3396015,17z" target="_blank" rel="noopener noreferrer" class="contact-pill">📍 Google Maps</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="inquiry-card">
+            <h3>Request a Callback or Bulk Slot</h3>
+            <p class="muted">
+              Planning a corporate meetup, weekend group match, coaching trial, or recurring monthly booking? Leave your details below.
+            </p>
+
+            <form id="inquiry-form" class="inquiry-form">
+              <div class="field">
+                <label for="inq-name">Your Name</label>
+                <input id="inq-name" name="name" type="text" placeholder="e.g., Arjun Chatterjee" required />
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="inq-phone">Phone / WhatsApp</label>
+                  <input id="inq-phone" name="phone" type="tel" placeholder="+91 98300 XXXXX" required />
+                </div>
+                <div class="field">
+                  <label for="inq-sport">Sport / Event</label>
+                  <select id="inq-sport" name="sport">
+                    <option value="Badminton">Badminton Court</option>
+                    <option value="Pickleball">Pickleball Court</option>
+                    <option value="Both / Tournament">Both / Group Tournament</option>
+                    <option value="Coaching Inquiry">Coaching / Membership</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-slot">Preferred Timing</label>
+                <select id="inq-slot" name="slotPreference">
+                  <option value="Morning (6 AM – 11 AM)">Morning Value Hours (6 AM – 11 AM)</option>
+                  <option value="Afternoon (12 PM – 5 PM)">Afternoon (12 PM – 5 PM)</option>
+                  <option value="Evening Peak (6 PM – 11:30 PM)">Evening Floodlit (6 PM – 11:30 PM)</option>
+                  <option value="Weekend Bulk">Weekend Group / Bulk Slot</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="inq-msg">Notes (Optional)</label>
+                <textarea id="inq-msg" name="message" rows="3" placeholder="Number of players, racket rentals needed, preferred date…"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+              <div id="inquiry-feedback" class="inquiry-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo Preview">
+    <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Close Preview">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <img
+          class="footer-logo"
+          src="/assets/the-smash-logo-transparent.png"
+          alt="The Smash Logo"
+        />
+        <div class="footer-brand">
+          <strong>The Smash (দি সমাজ)</strong>
+          <span>61, Basanta Lal Saha Rd, Kalabagan, Tollygunge, Kolkata 700053</span>
+        </div>
+      </div>
+      <div class="footer-sync-meta">
+        <span>Data Source: <a id="footer-source-link" href="https://share.google/sTMUJQR3x8wkCKUmE" target="_blank" rel="noopener noreferrer">share.google/sTMUJQR3x8wkCKUmE</a></span>
+        <span id="footer-last-sync">Last synced: --</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

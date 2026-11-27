@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: the-smash-brochure
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SOURCE_SHARE_URL
+        value: https://share.google/sTMUJQR3x8wkCKUmE

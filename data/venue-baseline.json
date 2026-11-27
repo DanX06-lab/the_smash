@@ -1,0 +1,265 @@
+{
+  "sourceShareUrl": "https://share.google/sTMUJQR3x8wkCKUmE",
+  "resolvedKnowledgeUrl": "https://www.google.com/search?kgmid=/g/11x1fd02vt&hl=en-IN&q=The+Smash",
+  "googleMapsUrl": "https://www.google.com/maps/place/The+Smash/@22.4951935,88.3396015,17z/data=!3m1!4b1!4m6!3m5!1s0x3a0271a2b1207bdb:0x36cf819ba865f77e!8m2!3d22.4951935!4d88.3396015!16s%2Fg%2F11x1fd02vt",
+  "kgmid": "/g/11x1fd02vt",
+  "venue": {
+    "name": "The Smash",
+    "localName": "দি সমাজ",
+    "category": "Sports Club · Indoor Badminton & Pickleball Arena",
+    "tagline": "Well-managed indoor sports club featuring badminton and pickleball courts.",
+    "ownerDescription": "A premium facility offering top-quality badminton and pickleball courts, designed for players of all levels to enjoy exciting matches and improve their game. Perfect for sports enthusiasts!",
+    "address": {
+      "street": "61, Basanta Lal Saha Rd",
+      "locality": "Kalabagan, Tollygunge",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": "700053",
+      "landmark": "Opposite South City Garden",
+      "full": "61, Basanta Lal Saha Rd, Kalabagan, Tollygunge, Kolkata, West Bengal 700053",
+      "plusCode": "F8WQ+3R Kolkata, West Bengal",
+      "lat": 22.4951935,
+      "lng": 88.3396015
+    },
+    "contact": {
+      "phoneDisplay": "074398 46078",
+      "phoneE164": "+917439846078",
+      "email": "thesmashblsaha@gmail.com",
+      "instagramHandle": "@thesmash_blsaha",
+      "instagramUrl": "https://www.instagram.com/thesmash_blsaha/",
+      "bookingPartner": "District by Zomato",
+      "bookingUrl": "https://www.district.in/play/the-smash-the-smash-kolkata-slots-booking"
+    },
+    "hours": {
+      "timezone": "Asia/Kolkata",
+      "openHour24": 6,
+      "openMinute": 0,
+      "closeHour24": 23,
+      "closeMinute": 30,
+      "displayRange": "6:00 AM – 11:30 PM",
+      "daysOpenPerYear": 365,
+      "schedule": [
+        { "day": "Monday", "short": "Mon", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Tuesday", "short": "Tue", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Wednesday", "short": "Wed", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Thursday", "short": "Thu", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Friday", "short": "Fri", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Saturday", "short": "Sat", "hours": "6:00 AM – 11:30 PM" },
+        { "day": "Sunday", "short": "Sun", "hours": "6:00 AM – 11:30 PM" }
+      ]
+    },
+    "ratings": {
+      "google": {
+        "score": 4.4,
+        "totalReviews": 105,
+        "breakdown": [
+          { "stars": 5, "count": 78 },
+          { "stars": 4, "count": 11 },
+          { "stars": 3, "count": 5 },
+          { "stars": 2, "count": 3 },
+          { "stars": 1, "count": 8 }
+        ]
+      },
+      "platforms": [
+        { "name": "KheloMore", "score": "4.8", "scale": "5", "countLabel": "54 ratings" },
+        { "name": "Justdial", "score": "4.5", "scale": "5", "countLabel": "102 votes" }
+      ]
+    },
+    "highlights": [
+      {
+        "title": "Pro Acrylic Multi-Sport Flooring",
+        "detail": "Blue & terracotta acrylic courts engineered for both pickleball bounce and badminton footwork, bordered by a green perimeter turf strip."
+      },
+      {
+        "title": "All-Weather Covered Shed",
+        "detail": "High steel-truss indoor roof with bright LED floodlights and natural cross-ventilation for 365-day rain-proof play."
+      },
+      {
+        "title": "Rackets Provided On-Site",
+        "detail": "No gear? Rackets are available at the venue for both badminton and pickleball sessions."
+      },
+      {
+        "title": "Dedicated Parking & Easy Landmark",
+        "detail": "Owner-confirmed parking space on-site right opposite South City Garden on Basanta Lal Saha Road."
+      }
+    ],
+    "pricingGuide": [
+      {
+        "tier": "Member Court Slot",
+        "rate": "₹600 / hr",
+        "note": "Reported by regular players for member bookings; ideal for morning & weekday sessions.",
+        "tag": "Best Value"
+      },
+      {
+        "tier": "Standard Non-Member Slot",
+        "rate": "₹800 / hr",
+        "note": "Pay-and-play hourly court access via District by Zomato or venue reception.",
+        "tag": "Walk-In & Online"
+      },
+      {
+        "tier": "Bulk Deals & Coaching",
+        "rate": "Custom Quote",
+        "note": "Monthly packs, corporate meetups, group tournaments, and training inquiries.",
+        "tag": "Groups & Teams"
+      }
+    ],
+    "topicChips": [
+      { "label": "court", "count": 19 },
+      { "label": "badminton", "count": 17 },
+      { "label": "ambience", "count": 10 },
+      { "label": "pickleball", "count": 8 },
+      { "label": "budget-friendly", "count": 3 },
+      { "label": "indoor turf", "count": 2 },
+      { "label": "supportive staff", "count": 2 },
+      { "label": "nice area", "count": 2 },
+      { "label": "come with friends", "count": 2 },
+      { "label": "cardio", "count": 2 }
+    ],
+    "popularTimes": {
+      "Monday": {
+        "peakSummary": "9 PM: Usually as busy as it gets",
+        "hours": { "6": 15, "7": 22, "8": 28, "9": 25, "10": 18, "11": 14, "12": 10, "13": 10, "14": 12, "15": 16, "16": 24, "17": 38, "18": 62, "19": 78, "20": 88, "21": 96, "22": 80, "23": 42 }
+      },
+      "Tuesday": {
+        "peakSummary": "9 PM: Usually as busy as it gets",
+        "hours": { "6": 15, "7": 20, "8": 25, "9": 22, "10": 16, "11": 12, "12": 10, "13": 10, "14": 12, "15": 18, "16": 26, "17": 40, "18": 64, "19": 80, "20": 90, "21": 95, "22": 76, "23": 38 }
+      },
+      "Wednesday": {
+        "peakSummary": "8 PM: Usually a little busy",
+        "hours": { "6": 14, "7": 20, "8": 24, "9": 20, "10": 15, "11": 12, "12": 10, "13": 10, "14": 14, "15": 18, "16": 28, "17": 42, "18": 58, "19": 68, "20": 74, "21": 70, "22": 55, "23": 32 }
+      },
+      "Thursday": {
+        "peakSummary": "9 PM: Usually as busy as it gets",
+        "hours": { "6": 16, "7": 24, "8": 28, "9": 24, "10": 18, "11": 14, "12": 10, "13": 10, "14": 14, "15": 20, "16": 30, "17": 45, "18": 65, "19": 82, "20": 92, "21": 97, "22": 78, "23": 40 }
+      },
+      "Friday": {
+        "peakSummary": "8 PM: Usually as busy as it gets",
+        "hours": { "6": 18, "7": 26, "8": 32, "9": 28, "10": 20, "11": 15, "12": 12, "13": 12, "14": 16, "15": 24, "16": 36, "17": 54, "18": 75, "19": 88, "20": 96, "21": 92, "22": 74, "23": 45 }
+      },
+      "Saturday": {
+        "peakSummary": "8 PM: Usually as busy as it gets",
+        "hours": { "6": 28, "7": 42, "8": 50, "9": 46, "10": 35, "11": 28, "12": 22, "13": 20, "14": 28, "15": 48, "16": 64, "17": 76, "18": 86, "19": 94, "20": 98, "21": 94, "22": 82, "23": 52 }
+      },
+      "Sunday": {
+        "peakSummary": "8 PM: Usually as busy as it gets",
+        "hours": { "6": 32, "7": 48, "8": 54, "9": 48, "10": 38, "11": 30, "12": 22, "13": 20, "14": 30, "15": 50, "16": 66, "17": 78, "18": 88, "19": 95, "20": 98, "21": 90, "22": 72, "23": 40 }
+      }
+    },
+    "reviews": [
+      {
+        "author": "Claudia Ellis",
+        "badge": "Local Guide · 141 reviews",
+        "rating": 5,
+        "dateLabel": "1 month ago",
+        "sport": "pickleball",
+        "text": "Great courts and friendly staff. The ventilation is good inside as well. Really enjoyed and definitely recommend."
+      },
+      {
+        "author": "RAJESH KOTHARI",
+        "badge": "Local Guide · 69 reviews",
+        "rating": 5,
+        "dateLabel": "7 months ago",
+        "sport": "pickleball",
+        "text": "Best pickle ball court opposite south city garden building."
+      },
+      {
+        "author": "j",
+        "badge": "Local Guide · 27 reviews",
+        "rating": 5,
+        "dateLabel": "2 weeks ago",
+        "sport": "badminton",
+        "text": "Best badminton court for booking."
+      },
+      {
+        "author": "Nikhil Agarwal",
+        "badge": "Local Guide · 33 reviews",
+        "rating": 5,
+        "dateLabel": "1 month ago",
+        "sport": "pickleball",
+        "text": "Fun place to be in for pickle ball and badminton."
+      },
+      {
+        "author": "Deepak Bothra",
+        "badge": "Local Guide · 275 reviews",
+        "rating": 5,
+        "dateLabel": "1 year ago",
+        "sport": "badminton",
+        "text": "Court is professionally built, not a jugaad. Location right opp South City Garden. Reasonable pricing and bulk deal available. Indoor fully covered, morning hours are great."
+      },
+      {
+        "author": "Sanchit Arora",
+        "badge": "5 reviews",
+        "rating": 5,
+        "dateLabel": "8 months ago",
+        "sport": "badminton",
+        "text": "Amazing court, very cooperative staff."
+      },
+      {
+        "author": "Aryan Singh",
+        "badge": "7 reviews",
+        "rating": 5,
+        "dateLabel": "1 year ago",
+        "sport": "badminton",
+        "text": "The floor is better than before, getting a good grip even without shoes. The ambience is good and invigorating."
+      },
+      {
+        "author": "Imtiaz Alam",
+        "badge": "4 reviews",
+        "rating": 5,
+        "dateLabel": "3 months ago",
+        "sport": "badminton",
+        "text": "Was there yesterday with my daughter and enjoyed playing at this venue. Needs mopping on a daily basis to prolong the life of the court. Apart from this everything was fine."
+      },
+      {
+        "author": "Mohit Panda",
+        "badge": "Local Guide · 56 reviews",
+        "rating": 2,
+        "dateLabel": "7 months ago",
+        "sport": "pickleball",
+        "text": "No parking space and the floor is very bad don't go to this place. Good for beginners.",
+        "ownerReply": {
+          "dateLabel": "3 months ago",
+          "text": "Sir we do have a parking space and the flooring that you are talking about is an acrylic flooring used for sports. We have that flooring as we also have pickleball as an option to play. Hope this information helps."
+        }
+      }
+    ],
+    "photos": [
+      {
+        "id": "main-court",
+        "title": "Main Indoor Court & Acrylic Surface",
+        "caption": "Blue & terracotta acrylic courts under high-bay LED floodlights with crisp white markings.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SeUGtZ4f8kCunz8MIyXeLpeHFo1tkI48VqMdkWbbXz_ij6_15wdijkSRRbMuqEpBE9V_1wkCot4ED6XMrCCe57GtNaw9lBBjQ4gN-1nOA6EDLEY1zAIJDe13bXC0N7hl19O5Qsgx8pjhg=s1360-w1360-h1020-rw"
+      },
+      {
+        "id": "court-net",
+        "title": "Pickleball & Badminton Net Setup",
+        "caption": "Competition-height net setup with green perimeter artificial turf strip.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RqEMJXYm7RS_e5txf5Yy89m570kZPl9FT7eGw69oODU4--uAPYf9N0mEhzatU2Kiq5ck8sKxqBc9ce2lwaxDV9tPRcEFXnM-FtWyRjElFgYEVVfKSaga5Ya88R-rK8hxjbbFFp-5FiZlE=w116-h194-n-k-no-nu"
+      },
+      {
+        "id": "arena-truss",
+        "title": "The Smash Reception & Signboard",
+        "caption": "Illuminated yellow & blue crest signboard welcoming players at the entrance.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T5LsOKt-Oc5FPW6i6BTiVVXTGIRDWKsa4BT-A9jyEufIHsV-TMkQcKZdL15465HgsDRyjIew7gH9MhNhTr7JoE2mMCI0ggreYho-WS3W0ulgitteQnbK2NeSIrR9v60bDkgT5QHNTPcNMn=s1360-w1360-h1020-rw"
+      },
+      {
+        "id": "reception-crest",
+        "title": "Official Crest Emblem",
+        "caption": "The Smash official pickleball & badminton shield emblem.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R1WafHjYqT6-7oj2SLeZL8lBNns9Vz5jN-vvuO1569q0lVsrip50_htB194E7E_Uqj3gdiFhVgX5wq3vddJiLk1R319ONVjbxi2Of2bwJEkvYHAC4bdZ7-VIHSUk1xwAuoAGqs=s0"
+      },
+      {
+        "id": "evening-session",
+        "title": "Evening Floodlit Sessions",
+        "caption": "Peak-hour action from 6 PM to 11:30 PM in Tollygunge.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TGl0_GzxhdH8Aam1Sg9S8AcM158eRr7-bwB8YRJRX63z4ld0MV6LJQy3o58RCUhsZwJbuXyxLye9REeqEmiDuiQgjNcJKQHv_7pEnJK8JtwgUhRa1NA0Ixtx2dgh2EzLf3Br9WCK-MA3g=w116-h146-n-k-no-nu"
+      },
+      {
+        "id": "street-approach",
+        "title": "Basanta Lal Saha Rd Entrance",
+        "caption": "Conveniently located opposite South City Garden, Kalabagan.",
+        "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Qr1DHluLsMZ__q6MFjl3Mea1H5nQ8eLBWF1_RXmmhc49Ed8uTwoaC1LQpjGOXvW1zf5zKcp1xUv6DMVUicDwoXOt9Xf6vr4uL8GJTYL4z-XUFRChNy1B6r2zCFrjQ-RqGcNzQx8dyVk6zd=w116-h83-n-k-no-nu"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "the-smash-brochure",
+  "version": "1.0.0",
+  "description": "Brochure website for The Smash (Tollygunge, Kolkata) with real-time Google share-link data syncing and IST live venue status.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
